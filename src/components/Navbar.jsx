@@ -9,8 +9,8 @@ export default function Navbar() {
           <span className="brand-mark" aria-hidden="true">CQ</span>
           <span>Canteen Queue</span>
         </Link>
-        <Link href="/menu" className="nav-link">Menu</Link>
-        <Link href="/queue" className="nav-link">Queue board</Link>
+        <Link href="/menu" className="nav-link nav-primary-link">Menu</Link>
+        <Link href="/queue" className="nav-link nav-primary-link">Queue board</Link>
         <AuthLinks />
       </div>
     </nav>
